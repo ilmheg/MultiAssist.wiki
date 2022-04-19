@@ -9,9 +9,9 @@ MultiAssist provides you with a skeleton with a baked animation. You can edit th
 Whatever you do, these animations can then be repacked into a .pap file and imported into FFXIV.
 
 # What 3D editors can I use with MultiAssist?
-Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with. Blender does not respect the 30FPS frame rate by default, but there are measures you can take to overcome this.
+Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with.
 
-If you are using .hkx exports, you must be using 3Ds Max 2010 - 2022 with the [HavokMax plugin](https://github.com/PredatorCZ/HavokMax).
+If you opt to use .hkx exports instead, you must be using 3Ds Max 2010 - 2022 with the [HavokMax plugin](https://github.com/PredatorCZ/HavokMax).
 
 # Alternatives to MultiAssist
 * [BlenderAssist](https://github.com/0ceal0t/BlenderAssist) by [0ceal0t](https://github.com/0ceal0t/)
