@@ -19,7 +19,7 @@ If you opt to use .hkx exports instead, you must be using 3Ds Max 2010 - 2022 wi
 
 # Alternatives to MultiAssist
 * [BlenderAssist](https://github.com/0ceal0t/BlenderAssist) by [0ceal0t](https://github.com/0ceal0t/)
-    * Similar project to MultiAssist. The entire workflow is confined to blender. 
+    * Similar project to MultiAssist. The entire workflow is confined to blender minus file extraction/re-importing. 
 * [VFXEditor](https://github.com/0ceal0t/Dalamud-VFXEditor) by [0ceal0t](https://github.com/0ceal0t/)
     * Easy and in-game way to swap animations, edit .pap timeline data, and much more.
 * [AnimAssist](https://github.com/lmcintyre/AnimAssist) by [Perchbird](https://github.com/lmcintyre/AnimAssist)
