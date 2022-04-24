@@ -13,7 +13,7 @@ Whatever you do, these animations can then be repacked into a .pap file and impo
 </p>
 
 # What 3D editors can I use with MultiAssist?
-Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with.
+Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with. (**Note:** As of v0.2.0 you should import/export your FBX from blender before using it in other editors. I am currently investigating this issue.)
 
 If you opt to use .hkx exports instead, you must be using 3Ds Max 2010 - 2022 with the [HavokMax plugin](https://github.com/PredatorCZ/HavokMax).
 
