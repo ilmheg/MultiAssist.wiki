@@ -1,7 +1,7 @@
 ![mabanner](https://github.com/ilmheg/MultiAssist/blob/main/gh/banner.png?raw=true)
 
 # What is MultiAssist?
-MultiAssist if a fork of AnimAssist and FBX2Havok that aims to assist with animation modding within FFXIV. It contains a GUI and some improvements.
+MultiAssist is a fork of [AnimAssist](https://github.com/lmcintyre/AnimAssist) and [FBX2Havok](https://github.com/lmcintyre/fbx2havok/tree/master/Core) that aims to assist with animation modding within FFXIV. It contains a GUI and some improvements.
 
 # What does MultiAssist enable me to do?
 MultiAssist provides you with a skeleton with a baked animation. You can edit this output to your liking, including porting animations from other skeletons, making edits to the original animation, or even creating a completely new animation.
