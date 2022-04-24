@@ -8,6 +8,10 @@ MultiAssist provides you with a skeleton with a baked animation. You can edit th
 
 Whatever you do, these animations can then be repacked into a .pap file and imported into FFXIV.
 
+<p align="center">
+    <img width=400 src="https://user-images.githubusercontent.com/103583531/164974302-7342a373-9332-455d-b594-6c134e9f7c2b.gif"
+</p>
+
 # What 3D editors can I use with MultiAssist?
 Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with.
 
