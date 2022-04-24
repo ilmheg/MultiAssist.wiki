@@ -14,6 +14,7 @@ Whatever you do, these animations can then be repacked into a .pap file and impo
         Au Ra with Crash Bandicoot's run, made with .fbx exports. 
     </p>
 </p>
+
 # What 3D editors can I use with MultiAssist?
 Any 3D editor that supports .FBX import/export is compatible with the FBX files you will end up with. (**Note:** As of v0.2.0 you should import/export your FBX from blender before using it in other editors. I am currently investigating this issue.)
 
